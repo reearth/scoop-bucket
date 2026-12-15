@@ -1,19 +1,19 @@
 {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/reearth/cli/releases/download/v1.0.2/reearth_1.0.2_windows_amd64.zip",
+            "url": "https://github.com/reearth/cli/releases/download/v1.0.3/reearth_1.0.3_windows_amd64.zip",
             "bin": [
                 "reearth.exe"
             ],
-            "hash": "f259a5a07bf7b8a1151f961552d14045c5fad9da2a7fd071210440983a540291"
+            "hash": "66883c33f7a7efac90d66ecef488e4ba8f1bf68eeb00d9a7a763693081fb4079"
         },
         "arm64": {
-            "url": "https://github.com/reearth/cli/releases/download/v1.0.2/reearth_1.0.2_windows_arm64.zip",
+            "url": "https://github.com/reearth/cli/releases/download/v1.0.3/reearth_1.0.3_windows_arm64.zip",
             "bin": [
                 "reearth.exe"
             ],
-            "hash": "4f6f34ca55526f1699c0705619808df7703c892ab2470ec7c38a4506521e71e7"
+            "hash": "58eef858a71a164ae4a0d559394360a9290ffe242b6375e8a0a612df96ffc8ab"
         }
     },
     "homepage": "https://reearth.io",
